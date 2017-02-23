@@ -30,6 +30,4 @@ Randint:  A random integer
 
 Variable: A number or text input that can be changed via input from the user or internal operations
 
-#: Used for notes inside programs
-
 Def/Define: Used for designing sub-programs
